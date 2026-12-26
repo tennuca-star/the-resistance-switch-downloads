@@ -1,8 +1,8 @@
 {
-  "version": "0.5.0",
-  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.5.0/the-resistance-nativo.nro",
-  "sizeBytes": 10315858,
-  "sha256": "dce94875e3cd37a41d6f95f17c43e2779445f38f10dff90535f4866a3f008e21",
-  "changelog": "v0.5.0: arquitetura modular (ui_gfx.h + vibration.h), otimizacoes 60fps, Votacao na Sala (joinha ao vivo 3..2..1..VOTEM!), Revelacao dos Votos direto nos cards (APROVOU/REJEITOU), legenda Duplas e 12 icones HD redesenhados.",
+  "version": "0.5.1",
+  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.5.1/the-resistance-nativo.nro",
+  "sizeBytes": 10328146,
+  "sha256": "e92e50209713aa0a906392914719a11f7254713e4f9db38b75a65f5361a3933e",
+  "changelog": "v0.5.1: visual fiel ao HTML Preview OLED — fundo atmosferico ciano/carmesim, Menu Inicial centralizado, Setup em 3 abas (Modo & Papeis, Primos, Sala & Config) + (+) INICIAR, cards verticais centralizados estilo LoL e barra inferior colorida.",
   "buildDate": "2026-12-26"
 }
