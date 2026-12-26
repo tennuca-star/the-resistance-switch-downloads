@@ -1,8 +1,8 @@
 {
-  "version": "0.4.0",
-  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.4.0/the-resistance-nativo.nro",
-  "sizeBytes": 10529214,
-  "sha256": "cc47aaa5fbd829b3c34818f0bf7e837af98bb8e5eb730444f6b83d685d1ef00d",
-  "changelog": "v0.4.0: audio nativo SDL2, 10 retratos originais de agentes, 4 temas visuais (OLED, Ano Novo, Natal, Neon), cronometro opcional de debate, banner TIME AZUL/VERMELHO para iniciantes, animacao de convocacao e embaralhamento de cartas antes da revelacao.",
+  "version": "0.5.0",
+  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.5.0/the-resistance-nativo.nro",
+  "sizeBytes": 10315858,
+  "sha256": "dce94875e3cd37a41d6f95f17c43e2779445f38f10dff90535f4866a3f008e21",
+  "changelog": "v0.5.0: arquitetura modular (ui_gfx.h + vibration.h), otimizacoes 60fps, Votacao na Sala (joinha ao vivo 3..2..1..VOTEM!), Revelacao dos Votos direto nos cards (APROVOU/REJEITOU), legenda Duplas e 12 icones HD redesenhados.",
   "buildDate": "2026-12-26"
 }
