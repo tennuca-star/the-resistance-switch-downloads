@@ -1,0 +1,59 @@
+name: Publicar Release Nativo
+
+on:
+  push:
+    branches:
+      - release-staging
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout staging
+        uses: actions/checkout@v4
+        with:
+          ref: release-staging
+
+      - name: Ler versao e validar NRO0
+        id: meta
+        run: |
+          python3 - << 'PY'
+          import json, hashlib, os
+          m = json.load(open('manifest-nativo.json'))
+          data = open('the-resistance-nativo.nro', 'rb').read()
+          assert data[0x10:0x14] == b'NRO0', 'Magic NRO0 ausente!'
+          sha = hashlib.sha256(data).hexdigest()
+          assert len(data) == m['sizeBytes'], f"Tamanho difere: {len(data)} != {m['sizeBytes']}"
+          assert sha == m['sha256'], f"SHA256 difere: {sha} != {m['sha256']}"
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f"version={m['version']}\n")
+              f.write(f"changelog={m['changelog']}\n")
+          PY
+        env:
+          PYTHONUNBUFFERED: "1"
+
+      - name: Criar Release sem selo Latest e anexar .nro
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="nativo-v${{ steps.meta.outputs.version }}"
+          gh release delete "$TAG" --cleanup-tag --yes 2>/dev/null || true
+          gh release create "$TAG" the-resistance-nativo.nro \
+            --title "The Resistance Nativo v${{ steps.meta.outputs.version }}" \
+            --latest=false \
+            --notes "${{ steps.meta.outputs.changelog }}"
+
+      - name: Atualizar manifest-nativo.json na main
+        run: |
+          cp manifest-nativo.json /tmp/manifest-nativo.json
+          git fetch origin main
+          git checkout main
+          cp /tmp/manifest-nativo.json manifest-nativo.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest-nativo.json
+          git diff --cached --quiet || git commit -m "Atualizar manifest-nativo.json para v${{ steps.meta.outputs.version }}"
+          git push origin main
