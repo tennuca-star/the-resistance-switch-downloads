@@ -24,4 +24,6 @@ um contador de segundos/memória/último botão na tela inicial e nas
 configurações. Na v1.1.2 o log ficou bem mais completo (boot passo a passo,
 memória a cada 250ms no começo, tempo de frame, GC e contadores de desenho).
 Na v1.1.3 ele mostra também quanto cada coleta de lixo liberou (gcLiberou).
+Na v1.1.4 ele registra o custo de memória de cada desenho e de cada
+camada da tela (linhas `desenho#N`), além do cache de telas.
 Envie esse arquivo para ajudar a descobrir a causa.

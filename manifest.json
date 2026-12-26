@@ -1,8 +1,8 @@
 {
-  "version": "1.1.3",
-  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/v1.1.3/the-resistance-switch.nro",
-  "sizeBytes": 57148294,
-  "sha256": "c196905f820064c733ad11788c68e8c0b38db8489a07c9664b48b45bd66ed317",
+  "version": "1.1.4",
+  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/v1.1.4/the-resistance-switch.nro",
+  "sizeBytes": 57162694,
+  "sha256": "c783f8c07ec7539ec2fd7c6828684e11bcb8c5044d9ff24d4bde4821a4b4ff77",
   "buildDate": "2026-12-26",
-  "changelog": "v1.1.3: memoria contida no Switch - tela parada nao redesenha (cada desenho somava ~70MiB nativos que o GC nao devolvia, provado pelo log), fonte do sistema sem fallback, heap do motor limitado e emergencia mais cedo. Para ficar aberta por minutos e dar tempo de atualizar pelo botao."
+  "changelog": "v1.1.4: ataca o acumulo de memoria por desenho - cache de telas em bitmap reutilizavel (revisitar tela nao redesenha tudo), render economico no Switch, log com delta de memoria por desenho e por camada, e progresso da atualizacao limitado para nao acumular durante o download."
 }
