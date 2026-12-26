@@ -30,4 +30,8 @@ Na v1.1.5 o jogo abre com uma tela de loading que prepara as telas
 frequentes e guarda o cache versionado em
 `sdmc:/switch/the-resistance/cache/v<versão>/` (pasta nova a cada
 atualização ou troca de tema, sem reaproveitar cache velho).
+Na v1.1.6 a resolução cheia nítida voltou (1280×720; a meia resolução da
+v1.1.5 ficou borrada), o loading não pré-desenha telas (são guardadas sob
+demanda) e o desenho passou para a GPU com cache gráfico limitado, para
+atacar o acúmulo de memória.
 Envie esse arquivo para ajudar a descobrir a causa.

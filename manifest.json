@@ -1,8 +1,1 @@
-{
-  "version": "1.1.5",
-  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/v1.1.5/the-resistance-switch.nro",
-  "sizeBytes": 57169974,
-  "sha256": "ffc347a0be6c4724f40897fe094ff6406df3fb1e3401e5d3e90250df2b5c3849",
-  "buildDate": "2026-12-26",
-  "changelog": "v1.1.5: loading inicial preparando as telas frequentes, cache versionado em sdmc:/switch/the-resistance/cache/v1.1.5 (invalidado a cada atualizacao/tema), telas guardadas em meia resolucao com pool maior para navegar sem acumular memoria, e cache grafico limitado."
-}
+{"buildDate":"2026-12-26","changelog":"v1.1.6: resolucao cheia nitida de volta (1280x720, sem meia resolucao borrada), loading sem pre-render pesado (telas guardadas sob demanda), renderer GPU com cache grafico de 32MiB para atacar o acumulo de memoria, e coleta de lixo apos cada desenho completo.","sha256":"267796b03d0459de4dbb23efd7be202eda172ac297ce1bee3112ea44f4f773dc","sizeBytes":57170982,"url":"https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/v1.1.6/the-resistance-switch.nro","version":"1.1.6"}
