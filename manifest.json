@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/v1.1.0/the-resistance-switch.nro",
-  "sizeBytes": 57118278,
-  "sha256": "cfe361eedd073c07ad4c9c78cc763e406534a180842cb44d8fd686b7bb8b0a9c",
+  "version": "1.1.1",
+  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/v1.1.1/the-resistance-switch.nro",
+  "sizeBytes": 57125782,
+  "sha256": "f1db3fb38619c50d8ef6d5d2de6a7e663163a67ae641c13585e302e1d06a7e3e",
   "buildDate": "2026-12-26",
-  "changelog": "v1.1.0: desenho a 30 fps no Switch (sem travar/fechar), atualização pelo botão dentro do jogo com backup, voto secreto com cortina e correções de regras e multi-controle."
+  "changelog": "v1.1.1: modo seguro no Switch (desenho por CPU, sem JIT) para nao congelar/fechar, log automatico de diagnostico no cartao e contador na tela inicial/configuracoes."
 }

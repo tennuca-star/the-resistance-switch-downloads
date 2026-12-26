@@ -15,3 +15,10 @@ desbloqueado. Este repositório contém só o arquivo pronto para instalar e o
 Dentro do jogo: **ATUALIZAÇÕES → Verificar Atualização no GitHub → Baixar e
 Instalar**. Sem computador ligado: se houver versão nova, ele baixa e troca o
 arquivo com cópia de segurança; se não houver, ele avisa e não mexe em nada.
+
+## Se o jogo travar ou fechar
+
+A partir da v1.1.1 o jogo grava um log automático em
+`sdmc:/switch/the-resistance-diagnostico.log` (novo a cada abertura) e mostra
+um contador de segundos/último botão na tela inicial e nas configurações.
+Envie esse arquivo para ajudar a descobrir a causa.
