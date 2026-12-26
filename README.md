@@ -18,8 +18,7 @@ arquivo com cópia de segurança; se não houver, ele avisa e não mexe em nada.
 
 ## Se o jogo travar ou fechar
 
-A partir da v1.1.1 o jogo grava um log automático em
-`sdmc:/switch/the-resistance-diagnostico.log` (novo a cada abertura) e mostra
+O jogo grava um log automático (novo a cada abertura) e mostra
 um contador de segundos/memória/último botão na tela inicial e nas
 configurações. Na v1.1.2 o log ficou bem mais completo (boot passo a passo,
 memória a cada 250ms no começo, tempo de frame, GC e contadores de desenho).
@@ -34,4 +33,9 @@ Na v1.1.6 a resolução cheia nítida voltou (1280×720; a meia resolução da
 v1.1.5 ficou borrada), o loading não pré-desenha telas (são guardadas sob
 demanda) e o desenho passou para a GPU com cache gráfico limitado, para
 atacar o acúmulo de memória.
-Envie esse arquivo para ajudar a descobrir a causa.
+Na v1.1.7 o cache de telas acerta na revisita (a chave não muda mais com
+emergência/controles), tudo do jogo fica na pasta única
+`sdmc:/switch/the-resistance/` (log único `diagnostico.log` com o sistema
+coletado, `save.json`, `backup.nro` e `cache/v<versão>/`; só o `.nro` fica
+solto em `sdmc:/switch/`) e o atualizador tenta 3 vezes com erro detalhado.
+Envie a pasta `the-resistance/` para ajudar a descobrir a causa.
