@@ -39,3 +39,7 @@ emergência/controles), tudo do jogo fica na pasta única
 coletado, `save.json`, `backup.nro` e `cache/v<versão>/`; só o `.nro` fica
 solto em `sdmc:/switch/`) e o atualizador tenta 3 vezes com erro detalhado.
 Envie a pasta `the-resistance/` para ajudar a descobrir a causa.
+Na v1.1.8 o foco deixou de ser uma tela nova: cada tela/aba tem uma
+base guardada e o foco é só uma moldura desenhada por cima, então navegar
+pelo menu, regras, configurações e atualizações não acumula memória a
+cada clique (misses de um dígito no log).
