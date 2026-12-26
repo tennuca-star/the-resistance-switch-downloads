@@ -1,1 +1,8 @@
-{"buildDate":"2026-12-26","changelog":"Nativo v0.3.7: causa raiz do Wi-Fi no Atmosphere corrigida (sem Modo Aviao), atualizador A/B corrigido + GitHub API sem cache, Touch no portatil, Modo Dock 1080p, visual completo v1.1.7 (5 medalhoes, trilha M1..M5, historico Y, anel segurar A, cartas anti-cola, 60fps) e vibracao individual 8 controles.","sha256":"7eb143270813f05cd43c3425f8b7b4a38c7ed1ae32546f9774b5dc172029fd52","sizeBytes":10407798,"url":"https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.3.7/the-resistance-nativo.nro","version":"0.3.7"}
+{
+  "version": "0.4.0",
+  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.4.0/the-resistance-nativo.nro",
+  "sizeBytes": 10529214,
+  "sha256": "cc47aaa5fbd829b3c34818f0bf7e837af98bb8e5eb730444f6b83d685d1ef00d",
+  "changelog": "v0.4.0: audio nativo SDL2, 10 retratos originais de agentes, 4 temas visuais (OLED, Ano Novo, Natal, Neon), cronometro opcional de debate, banner TIME AZUL/VERMELHO para iniciantes, animacao de convocacao e embaralhamento de cartas antes da revelacao.",
+  "buildDate": "2026-12-26"
+}
