@@ -26,4 +26,8 @@ memória a cada 250ms no começo, tempo de frame, GC e contadores de desenho).
 Na v1.1.3 ele mostra também quanto cada coleta de lixo liberou (gcLiberou).
 Na v1.1.4 ele registra o custo de memória de cada desenho e de cada
 camada da tela (linhas `desenho#N`), além do cache de telas.
+Na v1.1.5 o jogo abre com uma tela de loading que prepara as telas
+frequentes e guarda o cache versionado em
+`sdmc:/switch/the-resistance/cache/v<versão>/` (pasta nova a cada
+atualização ou troca de tema, sem reaproveitar cache velho).
 Envie esse arquivo para ajudar a descobrir a causa.

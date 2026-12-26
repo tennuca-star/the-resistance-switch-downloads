@@ -1,8 +1,8 @@
 {
-  "version": "1.1.4",
-  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/v1.1.4/the-resistance-switch.nro",
-  "sizeBytes": 57162694,
-  "sha256": "c783f8c07ec7539ec2fd7c6828684e11bcb8c5044d9ff24d4bde4821a4b4ff77",
+  "version": "1.1.5",
+  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/v1.1.5/the-resistance-switch.nro",
+  "sizeBytes": 57169974,
+  "sha256": "ffc347a0be6c4724f40897fe094ff6406df3fb1e3401e5d3e90250df2b5c3849",
   "buildDate": "2026-12-26",
-  "changelog": "v1.1.4: ataca o acumulo de memoria por desenho - cache de telas em bitmap reutilizavel (revisitar tela nao redesenha tudo), render economico no Switch, log com delta de memoria por desenho e por camada, e progresso da atualizacao limitado para nao acumular durante o download."
+  "changelog": "v1.1.5: loading inicial preparando as telas frequentes, cache versionado em sdmc:/switch/the-resistance/cache/v1.1.5 (invalidado a cada atualizacao/tema), telas guardadas em meia resolucao com pool maior para navegar sem acumular memoria, e cache grafico limitado."
 }
