@@ -1,8 +1,1 @@
-{
-  "version": "1.1.1",
-  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/v1.1.1/the-resistance-switch.nro",
-  "sizeBytes": 57125782,
-  "sha256": "f1db3fb38619c50d8ef6d5d2de6a7e663163a67ae641c13585e302e1d06a7e3e",
-  "buildDate": "2026-12-26",
-  "changelog": "v1.1.1: modo seguro no Switch (desenho por CPU, sem JIT) para nao congelar/fechar, log automatico de diagnostico no cartao e contador na tela inicial/configuracoes."
-}
+{"buildDate":"2026-12-26","changelog":"v1.1.2: correcao do vazamento de memoria que fechava o jogo em ~6s (GC forcado periodico, fundo sem bitmap de tela cheia, desenho so quando muda, modo de emergencia) e log de diagnostico bem mais completo.","sha256":"8013e396668b6b8368805ad1f1e8874ae89f8868fd3a83346894409f65646728","sizeBytes":57143382,"url":"https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/v1.1.2/the-resistance-switch.nro","version":"1.1.2"}

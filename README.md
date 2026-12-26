@@ -20,5 +20,7 @@ arquivo com cópia de segurança; se não houver, ele avisa e não mexe em nada.
 
 A partir da v1.1.1 o jogo grava um log automático em
 `sdmc:/switch/the-resistance-diagnostico.log` (novo a cada abertura) e mostra
-um contador de segundos/último botão na tela inicial e nas configurações.
+um contador de segundos/memória/último botão na tela inicial e nas
+configurações. Na v1.1.2 o log ficou bem mais completo (boot passo a passo,
+memória a cada 250ms no começo, tempo de frame, GC e contadores de desenho).
 Envie esse arquivo para ajudar a descobrir a causa.
