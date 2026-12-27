@@ -1,8 +1,8 @@
 {
-  "version": "0.6.0",
-  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.6.0/the-resistance-nativo.nro",
-  "sizeBytes": 11024671,
-  "sha256": "3c1a3f93911876064f04c3f6b1f23eeeffa16b22a2089f4631a3645e74ae3963",
-  "changelog": "v0.6.0: visual Console Pro — novo icone e titulo 'The Resistance', arte de estudio, anti-aliasing real via GPU (zero pixelacao), Menu Inicial em cards verticais com elevacao elastica, Regras em 4 cards visuais, rodape limpo em pilulas e opcao ENCERRAR PARTIDA na Pausa.",
-  "buildDate": "2026-12-26"
+  "version": "0.7.0",
+  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.7.0/the-resistance-nativo.nro",
+  "sizeBytes": 11935615,
+  "sha256": "c88939322d88e780fa6fbb9603f93ea18daabbaf21e81943265099c65cd66fc8",
+  "changelog": "v0.7.0: Estetica Sala de Guerra (WAR), 10 retratos HD e todos os 12 emblemas em arte de estudio, votacao com todos os cards na tela, execucao de missao com todos os convocados visiveis, vibracao tripla para Espiao, renomear jogadores via swkbd, relogio HH:MM, virada 3D, 3 trofeus de fim de jogo, teste de controles ao vivo e correcao do relancamento pos-atualizacao.",
+  "buildDate": "2026-12-27"
 }
