@@ -1,8 +1,8 @@
 {
-  "version": "0.9.1",
-  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.9.1/the-resistance-nativo.nro",
-  "sizeBytes": 15346151,
-  "sha256": "3ee418615161f7fc3d684dbfcde10c954e532e5cb952a5b6eed35bc85c1b3fb7",
-  "changelog": "v0.9.1: Correcao de qualidade na Dock! Deteccao nativa 1920x1080 Full HD na TV vs 1280x720 no Portatil OLED, troca dinamica ao encaixar/retirar da Dock sem comprimir a imagem e fontes rasterizadas em 1080p real (1.5x) na TV.",
+  "version": "0.9.4",
+  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.9.4/the-resistance-nativo.nro",
+  "sizeBytes": 15703911,
+  "sha256": "9b71c58686b4e0909a18b4189a92d4d8accffe6c25e1b963138c51c2e738838a",
+  "changelog": "v0.9.4: Redesign visual completo para TV a 3m (Rodada 3) — fotos proporcionais 4:5 com nomes gigantes, Cortina de Papel horizontal, cabecalhos abertos sem faixas pesadas, Votacao Secreta vertical com selo VOTOU no card inteiro e Dossie visual em 5 colunas (R1-R5).",
   "buildDate": "2026-12-27"
 }
