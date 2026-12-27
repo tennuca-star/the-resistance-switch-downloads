@@ -1,8 +1,8 @@
 {
-  "version": "0.9.0",
-  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.9.0/the-resistance-nativo.nro",
-  "sizeBytes": 15342055,
-  "sha256": "63b779a5756419720a79f57ef450aedf99c74571754fe37daaa9da37cd54b297",
-  "changelog": "v0.9.0: Conversao do design aprovado v1.6! Fontes Saira Condensed e Barlow, 28 icones SVG 256x256 sem pixelado, foco branco-ciano com cantoneiras (adeus barra amarela), rodape centralizado refinado, HUD com pilulas ovais R1-R5, cards horizontais full-portrait com nome gigante e selo NA BATALHA, botoes travados (Y) Aprovar/Sucesso e (A) Rejeitar/Sabotar com regra anti-entrega silenciosa na Execucao, Dossie da partida por extenso no (X) e Menu de Pausa em 2 colunas.",
+  "version": "0.9.1",
+  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.9.1/the-resistance-nativo.nro",
+  "sizeBytes": 15346151,
+  "sha256": "3ee418615161f7fc3d684dbfcde10c954e532e5cb952a5b6eed35bc85c1b3fb7",
+  "changelog": "v0.9.1: Correcao de qualidade na Dock! Deteccao nativa 1920x1080 Full HD na TV vs 1280x720 no Portatil OLED, troca dinamica ao encaixar/retirar da Dock sem comprimir a imagem e fontes rasterizadas em 1080p real (1.5x) na TV.",
   "buildDate": "2026-12-27"
 }
