@@ -1,8 +1,8 @@
 {
-  "version": "0.7.0",
-  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.7.0/the-resistance-nativo.nro",
-  "sizeBytes": 11935615,
-  "sha256": "c88939322d88e780fa6fbb9603f93ea18daabbaf21e81943265099c65cd66fc8",
-  "changelog": "v0.7.0: Estetica Sala de Guerra (WAR), 10 retratos HD e todos os 12 emblemas em arte de estudio, votacao com todos os cards na tela, execucao de missao com todos os convocados visiveis, vibracao tripla para Espiao, renomear jogadores via swkbd, relogio HH:MM, virada 3D, 3 trofeus de fim de jogo, teste de controles ao vivo e correcao do relancamento pos-atualizacao.",
+  "version": "0.8.0",
+  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.8.0/the-resistance-nativo.nro",
+  "sizeBytes": 16212743,
+  "sha256": "0933dc2c567d466847c5f02ab3af527ba6bffa88ec5d1627ada47ef4ec21f7b8",
+  "changelog": "v0.8.0: Redesign Visual AAA completo! Fundos taticos reais (mesa de comando, sala 3D e alerta vermelho), Home com artes de cena, retratos retangulares full-card com Dog Tags militares e historico M1-M5, Setup em 2 colunas com switches ligados/desligados, banners de impacto em todas as fases, carimbo CARTA SELADA, dossie de papel com painel lateral de aliados e tela final com 3 trofeus e fileira de revelacao.",
   "buildDate": "2026-12-27"
 }
