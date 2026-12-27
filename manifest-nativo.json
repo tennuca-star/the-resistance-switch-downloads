@@ -1,8 +1,8 @@
 {
-  "version": "0.8.0",
-  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.8.0/the-resistance-nativo.nro",
-  "sizeBytes": 16212743,
-  "sha256": "0933dc2c567d466847c5f02ab3af527ba6bffa88ec5d1627ada47ef4ec21f7b8",
-  "changelog": "v0.8.0: Redesign Visual AAA completo! Fundos taticos reais (mesa de comando, sala 3D e alerta vermelho), Home com artes de cena, retratos retangulares full-card com Dog Tags militares e historico M1-M5, Setup em 2 colunas com switches ligados/desligados, banners de impacto em todas as fases, carimbo CARTA SELADA, dossie de papel com painel lateral de aliados e tela final com 3 trofeus e fileira de revelacao.",
+  "version": "0.9.0",
+  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.9.0/the-resistance-nativo.nro",
+  "sizeBytes": 15342055,
+  "sha256": "63b779a5756419720a79f57ef450aedf99c74571754fe37daaa9da37cd54b297",
+  "changelog": "v0.9.0: Conversao do design aprovado v1.6! Fontes Saira Condensed e Barlow, 28 icones SVG 256x256 sem pixelado, foco branco-ciano com cantoneiras (adeus barra amarela), rodape centralizado refinado, HUD com pilulas ovais R1-R5, cards horizontais full-portrait com nome gigante e selo NA BATALHA, botoes travados (Y) Aprovar/Sucesso e (A) Rejeitar/Sabotar com regra anti-entrega silenciosa na Execucao, Dossie da partida por extenso no (X) e Menu de Pausa em 2 colunas.",
   "buildDate": "2026-12-27"
 }
