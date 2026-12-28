@@ -1,3 +1,8 @@
+> **AVISO DE MIGRAÇÃO (v0.9.5):** Este projeto foi unificado em um único repositório público:
+> **[https://github.com/tennuca-star/the-resistance-switch](https://github.com/tennuca-star/the-resistance-switch)** (código-fonte, docs, previews e Releases no mesmo lugar).
+>
+> Este repositório (`the-resistance-switch-downloads`) permanece apenas como ponte temporária até a `v0.9.5` para permitir que consoles já instalados migrem pelo Wi-Fi sem retirar o microSD.
+
 # The Resistance — Downloads para Nintendo Switch
 
 Arquivo do jogo **The Resistance** (homebrew `.nro`) para Nintendo Switch
