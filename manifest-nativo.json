@@ -1,8 +1,8 @@
 {
-  "version": "0.9.4",
-  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.9.4/the-resistance-nativo.nro",
+  "version": "0.9.5",
+  "url": "https://github.com/tennuca-star/the-resistance-switch-downloads/releases/download/nativo-v0.9.5/the-resistance-nativo.nro",
   "sizeBytes": 15703911,
-  "sha256": "9b71c58686b4e0909a18b4189a92d4d8accffe6c25e1b963138c51c2e738838a",
-  "changelog": "v0.9.4: Redesign visual completo para TV a 3m (Rodada 3) — fotos proporcionais 4:5 com nomes gigantes, Cortina de Papel horizontal, cabecalhos abertos sem faixas pesadas, Votacao Secreta vertical com selo VOTOU no card inteiro e Dossie visual em 5 colunas (R1-R5).",
+  "sha256": "02b0f580abe9fa9eb8b9787403ad575c11bd537a360019ad210ae194c74c9327",
+  "changelog": "v0.9.5 (ponte de migracao): Atualiza o jogo para o repositorio unico publico tennuca-star/the-resistance-switch + corrige versao local do atualizador + redesign visual TV-3m.",
   "buildDate": "2026-12-27"
 }
